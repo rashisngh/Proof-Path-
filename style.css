@@ -1,0 +1,58 @@
+@media (max-width: 768px) {   
+  .cards-container {
+    flex-direction: column;
+    font-size: 16px;
+  }
+  .name{
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  /* this media query is for our website to be funcional on phones and tablets */
+}
+.name{
+    display: flex;
+    justify-content: space-evenly
+}
+.heading1{
+    flex-wrap: wrap;
+    color: #f66868;
+    gap: 5px;
+}
+.button1{
+    align-self: center;
+}
+
+.cards1{ 
+    display: flex;
+    justify-content:center;
+    border: 2px;
+    background-color: rgb(242, 235, 235);
+    padding: 16px;
+    margin: 16px 0;
+    border-radius: 4px;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border: 3px solid grey;
+    width: 300px;
+    background-color: rgb(244, 246, 241);
+    padding: 10px;
+    margin: 16px;
+    border-radius: 6px;
+    box-sizing: border-box;
+
+}
+
+.cards-container{
+    display: flex;
+    flex: 1;
+    gap:20px;
+    justify-content: center;
+    
+}
+h3{
+    display: flex;
+    justify-content: center;
+}
